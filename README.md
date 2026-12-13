@@ -1,2 +1,39 @@
-# PAC3_Manovich_Reloaded
-En aquest repositori es parla sobre la hibridació aplicada a dos exemples pràctics seguint les pautes de Manovich.
+# PAC3_Manovich_Reloaded: La hibridació de mitjans als videojocs contemporanis
+La irrupció de la tecnologia ha donat lloc a un canvi en la cultura digital i està transformant la societat tal i com la coneixem. Tal i com es menciona en l'article de Miguel Gea Megías "Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto", aquesta adopció tecnològica ha donat peu a un canvi profund dels nostres hàbits i costums. 
+
+En el següent article parlarem de com el món dels videojocs ha entrat dins la rutina de les persones i com n'ha modificat la seva qualitat de vida a partir de la hibridació dels mitjans.
+
+## Marc Oliana Benedicto, 2026 (Cultura Digital, Grau de Multimèdia -UOC). Semestre 3 sota llicència Creative Commons CC-BY-SA 4.0
+
+"Un cop els ordinadors es van transformar en cases còmodes on habitaven una infinitat de mitjans simulats i nous, és natural esperar que comencessin a generar híbrids (Manovich *"El Software toma el mando"*, 2013, Capítol 3, p. 140) . 
+La hibridació implica, segons Manovich, la integració i la interacció de múltiples mitjans digitals en una única plataforma o ambient i, com a resultat, obtenim una experiència d’usuari més fluida i integrada.
+
+Mentre que en la multimèdia els diferents llenguatges conviuen junts però mantenen la seva identitat separada, en la hibridació dels mitjans les compatibilitats i propietats es fusionen mitjançant el programari per donar lloc a un nou *gestalt de mitjans*, és a dir, es fusionen per oferir una experiència nova i coherent (Manovich, 2013, Capítol 3, pp. 144-145; UOC, *Comparació entre hibridez y multimedia*).
+
+Tal com explica l'autor, aquesta evolució del metamedi ordinador es manifesta principalment a través de dues grans vies: Agrupant tècniques i formats de representació de mitjans físics i electrònics, y las noves tècniques de manipulació de la informació i formats de dades exclusives del metamitjà per formar noves combinacions de navegació i interaccions a través de l'interfície de l'usuari (Manovich, 2013, Capítol 3, p. 149).
+
+A partir d'aquest marc teòric, en aquest assaig analitzarem dos videojocs contemporanis que exemplifiquen a la perfecció aquestes dues vessants de la hibridació: per una banda, **Ring Fit Adventure** (Nintendo, 2019), un joc on el cos físic de l'usuari i les dades biomètriques s'integren dins de la interfície d'un joc de rol; i de l'altra, **Viewfinder** (Sad Owl Studios, 2023), on la fotografia plana (2D) es fusiona en temps real amb l'arquitectura espacial navegable (3D).
+
+## Ring Fit Adventure
+<img width="1280" height="720" alt="ring-fit-adventure-screenshot-0004" src="https://github.com/user-attachments/assets/ef5fee56-c5b2-46ed-86c8-8dd80af6cbe8" />*Peu de foto: Hibridació de l'espai 3D del joc combinant la guia postural de l'entrenador, la telemetria i l'aventura amb els nombres interactius. Font: Google Images.*
+
+### Descripció i mitjans que s'hi hibriden
+Llançat per Nintendo el 2019, *Ring Fit Adventure* és un títol basat en l'*exergaming*, un videojoc que trasllada al joc els moviments del jugador amb una total precisió utilitzant el **Ring-Con** (un dispositiu electrònic en forma de cercle en el que s'instal·la el *Joy-Con* dret, igual que un aro de pilates, però amb la peculiaritat de que disposa d'un sensor en el seu interior) i la **cinta de la cama** en la que s'hi introdueix el *Joy-Con* esquerre.
+
+Aquest joc trenca amb el paradigma tradicional del videojoc sedentari jugat amb comandament. L'experiència combina un videojoc d'aventures (RPG) en un món tridimensional amb una rutina d'entrenament físic guiada.
+
+Lluny de ser una simple suma d'elements separats, com passaria si poséssim un vídeo d'aeròbic mentre juguem, el programari fusiona quatre llenguatges anteriorment independents en una sola experiència coherent: el **videojoc d'aventura en 3D**, la finestra amb ***la vídeo-classe de fitness*** (amb un entrenador virtual animat que marca el ritme i corregeix la postura), la **sensorització física del cos** i la **telemetria biomètrica** (mesurament de pulsacions mitjançant el sensor del *Ring-Con* i la pulsera i el càlcul de calories a la part inferior esquerre per no interferir en l'experiència del joc).
+
+### Anàlisi amb "les ulleres de Manovich"
+Si observem aquest videojoc sota les ulleres de Manovich a *El software toma el mando* (2013), podem veure com **Ring Fit Adventure** és un clar exemple d'allò que l'autor defineix com la creació d'una nova *gestalt* de mitjans, és a dir, una característica on les interfícies, tècniques i les possibilitats més bàsiques dels diversos formats i propietats dels mitjans s'uneixen donant peu a experiències noves i coherents.
+
+En primer lloc, aquest títol exemplifica una de les grans vies de la hibridació descrites per l'autor: oferir **noves maneres de navegar i interaccionar amb el mitjà a través de l'interfície de l'usuari** (Manovich, 2013, Capítol 3, p.165).
+
+En aquest cas, la interfície abandona els botons convencionals i trasllada el control al moviment del cos humà, per exemple, córrer en el lloc amb el *Ring-Con* agafat fa avançar l'avatar pel món virtual, i executar un exercici físic qualsevol transforma algorítmicament un atac màgic contra els enemics.
+
+Per altra banda, tal i com deia Manovich, la simulació en un *software* substitueix tot un conjunt d'eines i materials utilitzats per a la manipulació de dades en temps real. En el cas de *Ring Fit Adventure* ho veiem clarament en l'impacte que té la transformació de l'exercici físic al gimnàs o a l'exterior amb els seus respectius materials a l'entrenament guiat per un entrenador virtual que mesura les teves constants a través del joc i l'entreteniment.
+
+Finalment, si analitzem la composició visual de la pantalla durant els combats desde la perspectiva del disseny dels híbrids, observem com el programari superposa en un mateix pla capes visualment heterogènies, com l'escenari fantàstic en 3D amb elements en 2D com les barres de vida o els comptadors de dany. A més a més, podem observar una finestra flotant amb el model de l'entrenador animat actuant com a mirall pels exercicis. Amb aquesta integració es pot demostrar que l'evolució dels mitjans en el camp dels videojocs pot permetre hibridar la pràctica esportiva presencial amb la simulació lúdica de l'entreteniment interactiu (Ferran Adell, 2024, *Fonaments i evolució de la multimèdia*, Apartat 1.5).
+
+**Trailer general** -->https://www.youtube.com/watch?v=RvaJJIRIBt8
+
