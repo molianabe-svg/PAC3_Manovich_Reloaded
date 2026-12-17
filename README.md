@@ -27,7 +27,7 @@ Llançat per Nintendo el 2019, *Ring Fit Adventure* és un títol basat en l'*ex
 
 Aquest joc trenca amb el paradigma tradicional del videojoc sedentari jugat amb comandament. L'experiència combina un videojoc d'aventures (RPG) en un món tridimensional amb una rutina d'entrenament físic guiada.
 
-
+![Animació de Viewfinder](Gif Ring Fit Adventure.gif)
 
 Lluny de ser una simple suma d'elements separats, com passaria si poséssim un vídeo d'aeròbic mentre juguem, el programari fusiona quatre llenguatges anteriorment independents en una sola experiència coherent: el **videojoc d'aventura en 3D**, la finestra amb ***la vídeo-classe de fitness*** (amb un entrenador virtual animat que marca el ritme i corregeix la postura), la **sensorització física del cos** i la **telemetria biomètrica** (mesurament de pulsacions mitjançant el sensor del *Ring-Con* i la pulsera i el càlcul de calories a la part inferior esquerre per no interferir en l'experiència del joc).
 
