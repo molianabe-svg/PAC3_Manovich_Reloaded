@@ -59,7 +59,12 @@ Per altra banda, tal i com deia Manovich, la simulació en un *software* substit
 
 Finalment, si analitzem la composició visual de la pantalla durant els combats desde la perspectiva del disseny dels híbrids, observem com el programari superposa en un mateix pla capes visualment heterogènies, com l'escenari fantàstic en 3D amb elements en 2D com les barres de vida o els comptadors de dany. A més a més, podem observar una finestra flotant amb el model de l'entrenador animat actuant com a mirall pels exercicis. Amb aquesta integració es pot demostrar que l'evolució dels mitjans en el camp dels videojocs pot permetre hibridar la pràctica esportiva presencial amb la simulació lúdica de l'entreteniment interactiu (Ferran Adell, 2024, *Fonaments i evolució de la multimèdia*, Apartat 1.5).
 
-**Trailer general** -->https://www.youtube.com/watch?v=RvaJJIRIBt8
+**Mira el trailer**
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=kdThIK1TC8g">
+    <img src="https://img.shields.io/badge/YouTube-Tràiler_Oficial_Ring_Fit-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tràiler oficial de Ring Fit Adventure" />
+  </a>
+</p>
 
 ## Viewfinder
 <img width="1280" height="720" alt="Viewfinder-gameplay-screenshot" src="https://cdn.akamai.steamstatic.com/steam/apps/1382070/ss_9c9a0cdfda4c09caa0e01db6d78dbafcae657291.1920x1080.jpg?t=1689778381"/> *Peu de foto: Integració instantania d'una fotografia en 2D dins l'entorn arquitectònic tridimensional del joc.*
@@ -86,7 +91,13 @@ En definitiva, el títol juga explícitament amb allò que l'investigador denomi
 
 Finalment, aquesta mecànica evidencia un tret fonamental del metamedi ordinador descrit al recurs d'aprenentatge de l'assignatura (Adell Español, F. (2014), Fonaments i evolució de la multimèdia, UOC, *1.4. La hibridación de los medios*): el programari no es limita a reproduir mitjans anteriors de manera passiva, sinó que els transforma en **dades manipulables**. Una fotografia instantània deixa de ser un record estàtic i tancat per convertir-se en un objecte elàstic i programable, capaç d'alterar les lleis físiques de l'escenari. D'aquesta manera, *Viewfinder* supera la frontera entre el creador de contingut i l'espectador: el jugador assumeix el rol d'un editor visual que "munta" i reconfigura l'espai en temps real, demostrant com la hibridació redefineix tant l'estètica com la manera d'habitar els entorns digitals contemporanis.
 
-**Trailer oficial del llençament** --> https://www.youtube.com/watch?v=bpmKFVt9f_w&t=1s
+**Mira el trailer**
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=crteKROYkHM">
+    <img src="https://img.shields.io/badge/YouTube-Tràiler_Oficial_Viewfinder-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tràiler oficial de Ring Fit Adventure" />
+  </a>
+</p>
 
 ## Bibliografia
 
