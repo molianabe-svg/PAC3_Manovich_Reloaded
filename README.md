@@ -71,7 +71,7 @@ Finalment, si analitzem la composició visual de la pantalla durant els combats 
 
 ### Descripció i mitjans que s'hi hibriden
 
-Llençat al 2023, per l'estudi escocès *Sad Owl Studios*, *Viewfinder* és un joc de trencaclosques en primera persona que planteja una mecànica sorprenent, però no nova conceptualment, tal i com s'explica en l'article de Juan Rubio pel blog Vandal: el joc permet agafar imatges, dibuixos estàtics, pintures o captures de pantalla en dues dimensions, col·locar-les davant dels ulls del jugador i projectar-les sobre el terreny del joc. A l'instant, la imatge plana es transforma en arquitectura tridimensional i transitable que substitueix l'escenari original i permet avançar.
+Llençat al 2023, per l'estudi escocès *Sad Owl Studios*, *Viewfinder* és un joc de trencaclosques en primera persona que planteja una mecànica sorprenent, però no nova conceptualment, tal i com s'explica en l'article de Juan Rubio (2023) pel blog Vandal: el joc permet agafar imatges, dibuixos estàtics, pintures o captures de pantalla en dues dimensions, col·locar-les davant dels ulls del jugador i projectar-les sobre el terreny del joc. A l'instant, la imatge plana es transforma en arquitectura tridimensional i transitable que substitueix l'escenari original i permet avançar.
 
 <p align="center">
 <img src="viewfinder-resize.gif" alt="Animació de Viewfinder" />
@@ -106,6 +106,8 @@ Finalment, aquesta mecànica evidencia un tret fonamental del metamedi ordinador
   Miguel Gea Megías, Universidad de Granada, 2022: https://mgea.github.io/CCpapers/#/MetodologiaCrowdsourcing/
 
   Adell Español, F. (2024) Fonaments i evolució de la multimèdia. [Recurs d’aprenentatge textual]. 1a. ed. Barcelona:   Universitat Oberta de Catalunya (FUOC): https://recursos-aprenentatge.uoc.edu/cultura-digital/c6dc40e8-74b1-4e6e-b902-540ecc968a2b/1-4-la-hibridacion-de-los-medios/index.html
+
+  Rubio. J (17/07/2023). *Análisis Viewfinder, el poder de la fotografía (PS5, PC)*. https://vandal.elespanol.com/analisis/ps5/viewfinder/144770#p-89
 
 ## Ús de la intel·ligència artificial
 
