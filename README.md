@@ -19,7 +19,14 @@ En el següent article parlarem de com el món dels videojocs ha entrat dins la 
 La hibridació implica, segons Manovich, la integració i la interacció de múltiples mitjans digitals en una única plataforma o ambient i, com a resultat, obtenim una experiència d’usuari més fluida i integrada.
 
 Mentre que en la multimèdia els diferents llenguatges conviuen junts però mantenen la seva identitat separada, en la hibridació dels mitjans les compatibilitats i propietats es fusionen mitjançant el programari per donar lloc a un nou *gestalt de mitjans*, és a dir, es fusionen per oferir una experiència nova i coherent (Manovich, 2013, Capítol 3, pp. 144-145; UOC, *Comparación entre hibridez y multimedia*).
-[taula de comparació entre Multimèdia i Hibridació]
+
+| Característica | Multimèdia tradicional | Hibridació de mitjans (Manovich) |
+| :--- | :--- | :--- |
+| **Definició bàsica** | Superposició o suma de formats diferents (text, àudio, imatge, vídeo). | Fusió profunda de tècniques i propietats de diferents mitjans en un nou llenguatge. |
+| **Relació entre elements** | Els mitjans conviuen junts, però mantenen la seva identitat separada. | Es creen noves *gestalts* on les fronteres entre mitjans desapareixen. |
+| **Paper del programari** | Actua com un "contenidor" que reprodueix els fitxers junts. | Transforma les propietats dels mitjans en dades manipulables i combinables. |
+| **Experiència d'usuari** | Combinació d'elements que es poden consumir per separat. | Experiència nova i coherent, diferent de viure els elements un per un. |
+| **Exemple** | Un llibre digital amb text i un vídeo incrustat al mig. | *Ring Fit Adventure* o *Viewfinder* (els dos casos d'estudi d'aquest article). |
 
 Tal com explica l'autor, aquesta evolució del metamedi ordinador es manifesta principalment a través de dues grans vies: Agrupant tècniques i formats de representació de mitjans físics i electrònics, y las noves tècniques de manipulació de la informació i formats de dades exclusives del metamitjà per formar noves combinacions de navegació i interaccions a través de l'interfície de l'usuari (Manovich, 2013, Capítol 3, p. 149; UOC, *Comparación entre hibridez y multimedia*).
 
@@ -80,6 +87,23 @@ En definitiva, el títol juga explícitament amb allò que l'investigador denomi
 Finalment, aquesta mecànica evidencia un tret fonamental del metamedi ordinador descrit al recurs d'aprenentatge de l'assignatura (Adell Español, F. (2014), Fonaments i evolució de la multimèdia, UOC, *1.4. La hibridación de los medios*): el programari no es limita a reproduir mitjans anteriors de manera passiva, sinó que els transforma en **dades manipulables**. Una fotografia instantània deixa de ser un record estàtic i tancat per convertir-se en un objecte elàstic i programable, capaç d'alterar les lleis físiques de l'escenari. D'aquesta manera, *Viewfinder* supera la frontera entre el creador de contingut i l'espectador: el jugador assumeix el rol d'un editor visual que "munta" i reconfigura l'espai en temps real, demostrant com la hibridació redefineix tant l'estètica com la manera d'habitar els entorns digitals contemporanis.
 
 **Trailer oficial del llençament** --> https://www.youtube.com/watch?v=bpmKFVt9f_w&t=1s
+
+## Bibliografia
+
+  Manovich, L. (2013). El software toma el mando Manovich,  Lev. Editorial UOC.
+  
+  Miguel Gea Megías, Universidad de Granada, 2022: https://mgea.github.io/CCpapers/#/MetodologiaCrowdsourcing/
+
+  Adell Español, F. (2024) Fonaments i evolució de la multimèdia. [Recurs d’aprenentatge textual]. 1a. ed. Barcelona: Universitat       Oberta de Catalunya (FUOC)
+
+# Ús de la intel·ligència artificial
+
+Per a la realització d'aquest article s'ha fet ús de la intel·ligència artificial com a eina de suport. S'ha usat principalment per a maquetar els elements multimèdia de l'article (Gif's, imatges, *badges*, etc.), juntament amb els meus coneixements d'HTML s'ha pogut millorar l'estètica de l'escrit.
+També m'ha ajudat amb l'escriptura dels requisits específics del codi en *markdown* per dibuixar una taula en la introducció. El contingut de l'interior de cada cel·la ha estat omplert per mi.
+
+Google. (2026). Gemini [Large Language Model]. https://gemini.google.com
+  
+## Llicència
 
 [![Llicència Creative Commons](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.ca)  
 Aquesta obra està subjecta a una llicència de [Reconeixement-CompartirIgual 4.0 Internacional de Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
