@@ -1,9 +1,13 @@
 # La hibridació de mitjans als videojocs contemporanis
-**Autor:** Marc Oliana Benedicto
 
-**Assignatura:** Cultura digital
-
-**Grau:** Multimèdia (2024), Universitat Oberta de Catalunya - Semestre 3
+<p align="center">
+  <img src="https://img.shields.io/badge/UOC-Cultura_Digital-blue" alt="Assignatura Cultura Digital" />
+  <img src="https://img.shields.io/badge/Grau-Multimèdia-purple" alt="Grau de Multimèdia" />
+  <img src="https://img.shields.io/badge/Author-Marc Oliana Benedicto-lightgrey" alt="Marc Oliana Benedicto as author" />
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca">
+    <img src="https://img.shields.io/badge/Llicència-CC_BY--SA_4.0-green" alt="Llicència Creative Commons" />
+  </a>
+</p>
 
 ## Introducció
 
@@ -77,4 +81,5 @@ Finalment, aquesta mecànica evidencia un tret fonamental del metamedi ordinador
 
 **Trailer oficial del llençament** --> https://www.youtube.com/watch?v=bpmKFVt9f_w&t=1s
 
-**Llicència:** Creative Commons CC-BY-SA 4.0
+[![Llicència Creative Commons](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.ca)  
+Aquesta obra està subjecta a una llicència de [Reconeixement-CompartirIgual 4.0 Internacional de Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/deed.ca).
