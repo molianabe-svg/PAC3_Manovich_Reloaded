@@ -1,6 +1,8 @@
 # La hibridació de mitjans als videojocs contemporanis
 **Autor:** Marc Oliana Benedicto
+
 **Assignatura:** Cultura digital
+
 **Grau:** Multimèdia (2024), Universitat Oberta de Catalunya - Semestre 3
 
 ## Introducció
