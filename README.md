@@ -33,7 +33,7 @@ Tal com explica l'autor, aquesta evolució del metamedi ordinador es manifesta p
 A partir d'aquest marc teòric, en aquest assaig analitzarem dos videojocs contemporanis que exemplifiquen a la perfecció aquestes dues vessants de la hibridació: per una banda, **Ring Fit Adventure** (Nintendo, 2019), un joc on el cos físic de l'usuari i les dades biomètriques s'integren dins de la interfície d'un joc de rol; i, de l'altra, **Viewfinder** (Sad Owl Studios, 2023), on la fotografia plana (2D) es fusiona en temps real amb l'arquitectura espacial navegable (3D).
 
 ## Ring Fit Adventure
-<img width="1280" height="720" alt="ring-fit-adventure-screenshot-0004" src="https://github.com/user-attachments/assets/ef5fee56-c5b2-46ed-86c8-8dd80af6cbe8" />*Peu de foto: Hibridació de l'espai 3D del joc combinant la guia postural de l'entrenador, la telemetria i l'aventura amb els nombres interactius. Font: Google Images.*
+<img width="1280" height="720" alt="ring-fit-adventure-screenshot" src="Multimèdia/ring-fit-adventure-screenshot.jpg" />*Peu de foto: Hibridació de l'espai 3D del joc combinant la guia postural de l'entrenador, la telemetria i l'aventura amb els nombres interactius. Font: Google Images.*
 
 ### Descripció i mitjans que s'hi hibriden
 Llançat per Nintendo el 2019, *Ring Fit Adventure* és un títol basat en l'*exergaming*, un videojoc que trasllada al joc els moviments del jugador amb una total precisió utilitzant el **Ring-Con** (un dispositiu electrònic en forma de cercle en el que s'instal·la el *Joy-Con* dret, igual que un aro de pilates, però amb la peculiaritat de que disposa d'un sensor en el seu interior) i la **cinta de la cama** en la que s'hi introdueix el *Joy-Con* esquerre.
@@ -67,14 +67,14 @@ Finalment, si analitzem la composició visual de la pantalla durant els combats 
 </p>
 
 ## Viewfinder
-<img width="1280" height="720" alt="Viewfinder-gameplay-screenshot" src="https://cdn.akamai.steamstatic.com/steam/apps/1382070/ss_9c9a0cdfda4c09caa0e01db6d78dbafcae657291.1920x1080.jpg?t=1689778381"/> *Peu de foto: Integració instantania d'una fotografia en 2D dins l'entorn arquitectònic tridimensional del joc.*
+<img width="1280" height="720" alt="Viewfinder-gameplay-screenshot" src="Multimèdia/viewfinder-screenshot.jpg"/> *Peu de foto: Integració instantania d'una fotografia en 2D dins l'entorn arquitectònic tridimensional del joc.*
 
 ### Descripció i mitjans que s'hi hibriden
 
 Llençat al 2023, per l'estudi escocès *Sad Owl Studios*, *Viewfinder* és un joc de trencaclosques en primera persona que planteja una mecànica sorprenent, però no nova conceptualment, tal i com s'explica en l'article de Juan Rubio (2023) pel blog Vandal: el joc permet agafar imatges, dibuixos estàtics, pintures o captures de pantalla en dues dimensions, col·locar-les davant dels ulls del jugador i projectar-les sobre el terreny del joc. A l'instant, la imatge plana es transforma en arquitectura tridimensional i transitable que substitueix l'escenari original i permet avançar.
 
 <p align="center">
-<img src="viewfinder-resize.gif" alt="Animació de Viewfinder" />
+<img src="Multimèdia/viewfinder-resize.gif" alt="Animació de Viewfinder" />
 <br/>
 <em>Peu de foto: Gameplay de Viewfinder. Font: Sad Owl Studios.</em>
 </p>
