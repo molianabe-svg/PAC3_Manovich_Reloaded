@@ -5,12 +5,12 @@ En el següent article parlarem de com el món dels videojocs ha entrat dins la 
 
 ## Marc Oliana Benedicto, 2026 (Cultura Digital, Grau de Multimèdia -UOC). Semestre 3 sota llicència Creative Commons CC-BY-SA 4.0
 
-"Un cop els ordinadors es van transformar en cases còmodes on habitaven una infinitat de mitjans simulats i nous, és natural esperar que comencessin a generar híbrids (Manovich *"El Software toma el mando"*, 2013, Capítol 3, p. 140) . 
+"Un cop els ordinadors es van transformar en cases còmodes on habitaven una infinitat de mitjans simulats i nous, és natural esperar que comencessin a generar híbrids (Manovich *"El Software toma el mando"*, 2013, Capítol 3, p. 140; UOC, *Comparación entre hibridez y multimedia*) . 
 La hibridació implica, segons Manovich, la integració i la interacció de múltiples mitjans digitals en una única plataforma o ambient i, com a resultat, obtenim una experiència d’usuari més fluida i integrada.
 
-Mentre que en la multimèdia els diferents llenguatges conviuen junts però mantenen la seva identitat separada, en la hibridació dels mitjans les compatibilitats i propietats es fusionen mitjançant el programari per donar lloc a un nou *gestalt de mitjans*, és a dir, es fusionen per oferir una experiència nova i coherent (Manovich, 2013, Capítol 3, pp. 144-145; UOC, *Comparació entre hibridez y multimedia*).
+Mentre que en la multimèdia els diferents llenguatges conviuen junts però mantenen la seva identitat separada, en la hibridació dels mitjans les compatibilitats i propietats es fusionen mitjançant el programari per donar lloc a un nou *gestalt de mitjans*, és a dir, es fusionen per oferir una experiència nova i coherent (Manovich, 2013, Capítol 3, pp. 144-145; UOC, *Comparación entre hibridez y multimedia*).
 
-Tal com explica l'autor, aquesta evolució del metamedi ordinador es manifesta principalment a través de dues grans vies: Agrupant tècniques i formats de representació de mitjans físics i electrònics, y las noves tècniques de manipulació de la informació i formats de dades exclusives del metamitjà per formar noves combinacions de navegació i interaccions a través de l'interfície de l'usuari (Manovich, 2013, Capítol 3, p. 149).
+Tal com explica l'autor, aquesta evolució del metamedi ordinador es manifesta principalment a través de dues grans vies: Agrupant tècniques i formats de representació de mitjans físics i electrònics, y las noves tècniques de manipulació de la informació i formats de dades exclusives del metamitjà per formar noves combinacions de navegació i interaccions a través de l'interfície de l'usuari (Manovich, 2013, Capítol 3, p. 149; UOC, *Comparación entre hibridez y multimedia*).
 
 A partir d'aquest marc teòric, en aquest assaig analitzarem dos videojocs contemporanis que exemplifiquen a la perfecció aquestes dues vessants de la hibridació: per una banda, **Ring Fit Adventure** (Nintendo, 2019), un joc on el cos físic de l'usuari i les dades biomètriques s'integren dins de la interfície d'un joc de rol; i de l'altra, **Viewfinder** (Sad Owl Studios, 2023), on la fotografia plana (2D) es fusiona en temps real amb l'arquitectura espacial navegable (3D).
 
@@ -27,7 +27,7 @@ Lluny de ser una simple suma d'elements separats, com passaria si poséssim un v
 ### Anàlisi amb "les ulleres de Manovich"
 Si observem aquest videojoc sota les ulleres de Manovich a *El software toma el mando* (2013), podem veure com **Ring Fit Adventure** és un clar exemple d'allò que l'autor defineix com la creació d'una nova *gestalt* de mitjans, és a dir, una característica on les interfícies, tècniques i les possibilitats més bàsiques dels diversos formats i propietats dels mitjans s'uneixen donant peu a experiències noves i coherents.
 
-En primer lloc, aquest títol exemplifica una de les grans vies de la hibridació descrites per l'autor: oferir **noves maneres de navegar i interaccionar amb el mitjà a través de l'interfície de l'usuari** (Manovich, 2013, Capítol 3, p.165).
+En primer lloc, aquest títol exemplifica una de les grans vies de la hibridació descrites per l'autor: oferir **noves maneres de navegar i interaccionar amb el mitjà a través de l'interfície de l'usuari** (Manovich, 2013, Capítol 3, p.165; UOC, *Comparación entre hibridez y multimedia*).
 
 En aquest cas, la interfície abandona els botons convencionals i trasllada el control al moviment del cos humà, per exemple, córrer en el lloc amb el *Ring-Con* agafat fa avançar l'avatar pel món virtual, i executar un exercici físic qualsevol transforma algorítmicament un atac màgic contra els enemics.
 
@@ -37,3 +37,21 @@ Finalment, si analitzem la composició visual de la pantalla durant els combats 
 
 **Trailer general** -->https://www.youtube.com/watch?v=RvaJJIRIBt8
 
+## Viewfinder
+<img width="1280" height="720" alt="Viewfinder-gameplay-screenshot" src="https://cdn.akamai.steamstatic.com/steam/apps/1382070/ss_9c9a0cdfda4c09caa0e01db6d78dbafcae657291.1920x1080.jpg?t=1689778381"/> *Peu de foto: Integració instantania d'una fotografia en 2D dins l'entorn arquitectònic tridimensional del joc.*
+
+### Descripció i mitjans que s'hi hibriden
+
+Llençat al 2023, per l'estudi escocès *Sad Owl Studios*, *Viewfinder* és un joc de trencaclosques en primera persona que planteja una mecànica sorprenent, però no nova conceptualment, tal i com s'explica en l'article de Juan Rubio pel blog Vandal: el joc permet agafar imatges, dibuixos estàtics, pintures o captures de pantalla en dues dimensions, col·locar-es davant dels ulls del jugador i projectar-les sobre el terreny del joc. A l'instant, la imatge plana es transforma en arquitectura tridimensional real i transitable que substitueix l'escenari original i permet avançar.
+
+A diferència dels jocs convencionals on les textures 2D serveixen únicament per recobrir una geometria 3D, a *Viewfinder* el programari fusiona en una sola experiència interactiva tres conceptes que acostumen a presentar-se per separat: la **fotografia i il·lustració plana (2D)**, l'**espai arquitectònic navegable en 3D** i **les tècniques de manipulació i tractament d'imatges**, com per exemple, retallar, girar i ajustar la perspectiva.
+
+### Anàlisi amb "les ulleres de Manovich"
+
+Si observem aquest cas sota la perspectiva de Lev Manovich a *El software toma el mando* (2013), podem veure que aquest programari actua com una materialització literal i jugable del que l'autor descriu com la ruptura de la frontera entre mitjans diferents (Manovich, 2013, Capítol 3, pp 140 - 141; UOC, *Comparación entre hibridez y multimedia*). 
+
+Tal i com menciona Manovich (*Capítol 3, pp 155-157; UOC, "*La evolución del metamedio ordenador*"), l'ús de l'espai virtual en tres dimensions com a plataforma pel disseny de mitjans, realment significa utilitzar una sèrie d'algoritmes que controlen la càmara, situen els objectes en l'espai i simulen la difusió espacial. És per això que podem considerar que *Viewfinder* exemplifica a la perfecció la situació descrita per l'investigador ja que, el jugador no només observa aquesta convivència sino que la manipula com a mecànica central per resoldre els enigmes.
+
+En definitiva, el títol juga explícitament amb allò que l'investigador denomina l'**estètica d'hibridació** (Manovich, 2013, Capítol 3, pp 161-162; UOC, "*La hibridación*") i que ell defineix com a la "personalitat" que projecten les obres a través de les combinacions i reconfiguracions de mitjans per a produir nous mitjans. En lloc de buscar un fotorealisme homogeni on s'amaguen les costures entre formats, *Viewfinder* exhibeix la barreja: una fotografia amb estètica de Polaroid antiga, un dibuix a llapis o un escenari amb filtre de videojoc "retro" conserven la seva textura i estil original mentre conviuen, retallats, dins d'un món 3D realista. D'aquesta manera, la manipulació de capes visuals -agafar una fotografia d'una impresora, girar-la per convertir-la en un pont que et permet avançar i resoldre enigmes- es converteix en la mateixa física del món virtual.
+
+**Trailer oficial del llençament** --> https://www.youtube.com/watch?v=bpmKFVt9f_w&t=1s
