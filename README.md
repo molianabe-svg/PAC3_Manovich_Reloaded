@@ -105,7 +105,7 @@ Finalment, aquesta mecànica evidencia un tret fonamental del metamedi ordinador
   
   Miguel Gea Megías, Universidad de Granada, 2022: https://mgea.github.io/CCpapers/#/MetodologiaCrowdsourcing/
 
-  Adell Español, F. (2024) Fonaments i evolució de la multimèdia. [Recurs d’aprenentatge textual]. 1a. ed. Barcelona: Universitat       Oberta de Catalunya (FUOC)
+  Adell Español, F. (2024) Fonaments i evolució de la multimèdia. [Recurs d’aprenentatge textual]. 1a. ed. Barcelona:   Universitat Oberta de Catalunya (FUOC): https://recursos-aprenentatge.uoc.edu/cultura-digital/c6dc40e8-74b1-4e6e-b902-540ecc968a2b/1-4-la-hibridacion-de-los-medios/index.html
 
 ## Ús de la intel·ligència artificial
 
