@@ -41,7 +41,7 @@ Llançat per Nintendo el 2019, *Ring Fit Adventure* és un títol basat en l'*ex
 Aquest joc trenca amb el paradigma tradicional del videojoc sedentari jugat amb comandament. L'experiència combina un videojoc d'aventures (RPG) en un món tridimensional amb una rutina d'entrenament físic guiada.
 
 <p align="center">
-<img src="ring-fit-adventure-resize.gif" alt="Animació de Ring Fit Adventure" />
+<img src="Multimèdia/ring-fit-adventure-resize.gif" alt="Animació de Ring Fit Adventure" />
 <br/>
 <em>Peu de foto: Gameplay de Ring Fit Adventure. Font: Nintendo.</em>
 </p>
