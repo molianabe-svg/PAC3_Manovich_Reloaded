@@ -1,14 +1,19 @@
-# PAC3_Manovich_Reloaded: La hibridació de mitjans als videojocs contemporanis
+# La hibridació de mitjans als videojocs contemporanis
+**Autor:** Marc Oliana Benedicto
+**Assignatura:** Cultura digital
+**Grau:** Multimèdia (2024), Universitat Oberta de Catalunya - Semestre 3
+
+## Introducció
+
 La irrupció de la tecnologia ha donat lloc a un canvi en la cultura digital i està transformant la societat tal i com la coneixem. Tal i com es menciona en l'article de Miguel Gea Megías "Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto", aquesta adopció tecnològica ha donat peu a un canvi profund dels nostres hàbits i costums. 
 
 En el següent article parlarem de com el món dels videojocs ha entrat dins la rutina de les persones i com n'ha modificat la seva qualitat de vida a partir de la hibridació dels mitjans.
-
-## Marc Oliana Benedicto, 2026 (Cultura Digital, Grau de Multimèdia -UOC). Semestre 3 sota llicència Creative Commons CC-BY-SA 4.0
 
 "Un cop els ordinadors es van transformar en cases còmodes on habitaven una infinitat de mitjans simulats i nous, és natural esperar que comencessin a generar híbrids (Manovich *"El Software toma el mando"*, 2013, Capítol 3, p. 140; UOC, *Comparación entre hibridez y multimedia*) . 
 La hibridació implica, segons Manovich, la integració i la interacció de múltiples mitjans digitals en una única plataforma o ambient i, com a resultat, obtenim una experiència d’usuari més fluida i integrada.
 
 Mentre que en la multimèdia els diferents llenguatges conviuen junts però mantenen la seva identitat separada, en la hibridació dels mitjans les compatibilitats i propietats es fusionen mitjançant el programari per donar lloc a un nou *gestalt de mitjans*, és a dir, es fusionen per oferir una experiència nova i coherent (Manovich, 2013, Capítol 3, pp. 144-145; UOC, *Comparación entre hibridez y multimedia*).
+[taula de comparació entre Multimèdia i Hibridació]
 
 Tal com explica l'autor, aquesta evolució del metamedi ordinador es manifesta principalment a través de dues grans vies: Agrupant tècniques i formats de representació de mitjans físics i electrònics, y las noves tècniques de manipulació de la informació i formats de dades exclusives del metamitjà per formar noves combinacions de navegació i interaccions a través de l'interfície de l'usuari (Manovich, 2013, Capítol 3, p. 149; UOC, *Comparación entre hibridez y multimedia*).
 
@@ -21,6 +26,8 @@ A partir d'aquest marc teòric, en aquest assaig analitzarem dos videojocs conte
 Llançat per Nintendo el 2019, *Ring Fit Adventure* és un títol basat en l'*exergaming*, un videojoc que trasllada al joc els moviments del jugador amb una total precisió utilitzant el **Ring-Con** (un dispositiu electrònic en forma de cercle en el que s'instal·la el *Joy-Con* dret, igual que un aro de pilates, però amb la peculiaritat de que disposa d'un sensor en el seu interior) i la **cinta de la cama** en la que s'hi introdueix el *Joy-Con* esquerre.
 
 Aquest joc trenca amb el paradigma tradicional del videojoc sedentari jugat amb comandament. L'experiència combina un videojoc d'aventures (RPG) en un món tridimensional amb una rutina d'entrenament físic guiada.
+
+
 
 Lluny de ser una simple suma d'elements separats, com passaria si poséssim un vídeo d'aeròbic mentre juguem, el programari fusiona quatre llenguatges anteriorment independents en una sola experiència coherent: el **videojoc d'aventura en 3D**, la finestra amb ***la vídeo-classe de fitness*** (amb un entrenador virtual animat que marca el ritme i corregeix la postura), la **sensorització física del cos** i la **telemetria biomètrica** (mesurament de pulsacions mitjançant el sensor del *Ring-Con* i la pulsera i el càlcul de calories a la part inferior esquerre per no interferir en l'experiència del joc).
 
@@ -57,3 +64,5 @@ En definitiva, el títol juga explícitament amb allò que l'investigador denomi
 Finalment, aquesta mecànica evidencia un tret fonamental del metamedi ordinador descrit al recurs d'aprenentatge de l'assignatura (Adell Español, F. (2014), Fonaments i evolució de la multimèdia, UOC, *1.4. La hibridación de los medios*): el programari no es limita a reproduir mitjans anteriors de manera passiva, sinó que els transforma en **dades manipulables**. Una fotografia instantània deixa de ser un record estàtic i tancat per convertir-se en un objecte elàstic i programable, capaç d'alterar les lleis físiques de l'escenari. D'aquesta manera, *Viewfinder* supera la frontera entre el creador de contingut i l'espectador: el jugador assumeix el rol d'un editor visual que "munta" i reconfigura l'espai en temps real, demostrant com la hibridació redefineix tant l'estètica com la manera d'habitar els entorns digitals contemporanis.
 
 **Trailer oficial del llençament** --> https://www.youtube.com/watch?v=bpmKFVt9f_w&t=1s
+
+**Llicència:** Creative Commons CC-BY-SA 4.0
