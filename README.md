@@ -107,7 +107,7 @@ Finalment, aquesta mecànica evidencia un tret fonamental del metamedi ordinador
 
   Adell Español, F. (2024) Fonaments i evolució de la multimèdia. [Recurs d’aprenentatge textual]. 1a. ed. Barcelona: Universitat       Oberta de Catalunya (FUOC)
 
-# Ús de la intel·ligència artificial
+## Ús de la intel·ligència artificial
 
 Per a la realització d'aquest article s'ha fet ús de la intel·ligència artificial com a eina de suport. S'ha usat principalment per a maquetar els elements multimèdia de l'article (Gif's, imatges, *badges*, etc.), juntament amb els meus coneixements d'HTML s'ha pogut millorar l'estètica de l'escrit.
 També m'ha ajudat amb l'escriptura dels requisits específics del codi en *markdown* per dibuixar una taula en la introducció. El contingut de l'interior de cada cel·la ha estat omplert per mi.
